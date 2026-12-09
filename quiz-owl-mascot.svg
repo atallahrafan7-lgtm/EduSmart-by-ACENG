@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <title>Maskot burung hantu kuis EduSmart</title>
+  <desc>Burung hantu biru berkacamata dan bertoga oranye, memegang papan tanda tanya.</desc>
+  <defs>
+    <linearGradient id="body" x1="226" y1="252" x2="526" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#66B5F2"/>
+      <stop offset="1" stop-color="#347BC4"/>
+    </linearGradient>
+    <linearGradient id="board" x1="517" y1="354" x2="715" y2="558" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#EAF6FF"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M253 386c-31-23-54-49-69-79-9 49 2 89 34 119m326-40c30-23 51-51 64-82 12 49 3 90-26 122" fill="#418FD4" stroke="#26476B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M214 447c0-123 81-217 187-217s187 94 187 217v127c0 81-83 127-187 127s-187-46-187-127V447Z" fill="url(#body)" stroke="#26476B" stroke-width="15"/>
+  <path d="M237 493c-52 7-86 48-86 99 0 43 29 71 83 63m383-162c52 7 86 48 86 99 0 43-29 71-83 63" fill="#4B9DDF" stroke="#26476B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M293 504c-25 34-36 78-29 125 11 67 61 108 137 108 77 0 127-41 138-108 7-47-4-91-29-125-30 20-67 31-109 31s-78-11-108-31Z" fill="#FFF2D7" stroke="#26476B" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M337 583c15 10 31 15 47 15m32 0c16 0 32-5 47-15" stroke="#E6B96D" stroke-width="9" stroke-linecap="round"/>
+  <path d="M348 622c11 9 23 13 36 13m32 0c13 0 25-4 36-13" stroke="#E6B96D" stroke-width="9" stroke-linecap="round"/>
+
+  <path d="M250 363c15-62 68-103 129-103 49 0 83 20 112 56 34 43 42 100 19 145-24 47-68 70-128 70s-104-23-128-70c-16-32-17-66-4-98Z" fill="#F8FCFF" stroke="#26476B" stroke-width="13"/>
+  <path d="M385 321c-31-26-83-24-110 9-27 33-21 82 10 108 28 24 74 25 103-2 28 27 75 26 103 2 31-26 37-75 10-108-27-33-79-35-110-9h-6Z" fill="#D9EEFC"/>
+
+  <g stroke="#26476B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="337" cy="391" r="52" fill="#fff"/>
+    <circle cx="449" cy="391" r="52" fill="#fff"/>
+    <path d="M389 383c10-8 22-8 32 0"/>
+    <path d="M285 378h-23m290 0h-23"/>
+  </g>
+  <ellipse cx="350" cy="393" rx="12" ry="17" fill="#26476B"/>
+  <ellipse cx="436" cy="393" rx="12" ry="17" fill="#26476B"/>
+  <circle cx="354" cy="387" r="4" fill="#fff"/>
+  <circle cx="440" cy="387" r="4" fill="#fff"/>
+  <path d="m391 414-17 22c-4 6 0 14 8 14h30c8 0 12-8 8-14l-17-22a8 8 0 0 0-12 0Z" fill="#FF9D3D" stroke="#26476B" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M362 461c13 14 25 20 38 20s25-6 38-20" stroke="#26476B" stroke-width="9" stroke-linecap="round"/>
+
+  <g stroke="#26476B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 242c22-21 50-32 81-32s59 11 81 32l-81 28-81-28Z" fill="#FFB144"/>
+    <path d="m411 196 111 42-111 43-111-43 111-42Z" fill="#FFD267"/>
+    <path d="M520 240v59"/>
+  </g>
+  <circle cx="520" cy="306" r="9" fill="#FF9D3D" stroke="#26476B" stroke-width="7"/>
+  <path d="M392 251v17m38-17v17" stroke="#E98B2C" stroke-width="7" stroke-linecap="round"/>
+
+  <path d="M477 491c22-23 44-32 66-26 18 5 31 19 37 39" fill="#4B9DDF" stroke="#26476B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M548 389h170a20 20 0 0 1 20 20v142a20 20 0 0 1-20 20H548a20 20 0 0 1-20-20V409a20 20 0 0 1 20-20Z" fill="url(#board)" stroke="#26476B" stroke-width="13"/>
+  <path d="M602 442c0-13 9-21 22-21 13 0 22 8 22 20 0 10-6 16-16 23-7 5-10 10-10 18" stroke="#FF9D3D" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="624" cy="529" r="8" fill="#FF9D3D"/>
+  <path d="M515 467c2-13 13-21 25-18 10 2 15 12 13 23l-3 15c-2 12-12 18-22 15-10-3-16-13-13-23l4-12Z" fill="#66B5F2" stroke="#26476B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M704 300v-21m34 35 15-15m1 49h22" stroke="#FFB144" stroke-width="10" stroke-linecap="round"/>
+  <path d="m195 257 8 17 19 3-14 13 3 19-16-9-17 9 4-19-14-13 19-3 8-17Z" fill="#FFB144"/>
+  <path d="m576 256 6 12 14 2-10 10 2 14-12-7-13 7 3-14-10-10 14-2 6-12Z" fill="#75C8F4"/>
+</svg>

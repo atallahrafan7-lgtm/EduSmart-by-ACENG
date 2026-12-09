@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#fff"/>
+
+  <g stroke="#6857E8" stroke-linecap="round" stroke-linejoin="round" stroke-width="14">
+    <path d="M170 125c0-20 14-35 34-35 19 0 33 14 33 32 0 14-7 23-19 31-11 7-16 15-16 27"/>
+    <circle cx="202" cy="214" r="7" fill="#6857E8" stroke="none"/>
+  </g>
+
+  <g stroke="#22B879" stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
+    <circle cx="600" cy="175" r="76" fill="#E9FBF3" stroke="#22B879" stroke-width="12"/>
+    <path d="m561 175 26 27 54-57"/>
+  </g>
+
+  <g stroke="#F05A62" stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
+    <circle cx="1000" cy="175" r="76" fill="#FFF0F0" stroke="#F05A62" stroke-width="12"/>
+    <path d="m971 146 58 58m0-58-58 58"/>
+  </g>
+
+  <g stroke="#E89122" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
+    <path d="M159 513h86v24c0 52-17 79-43 79s-43-27-43-79v-24Z" fill="#FFC247"/>
+    <path d="M159 533h-29v18c0 30 17 45 45 44m70-62h29v18c0 30-17 45-45 44" fill="#FFD978"/>
+    <path d="M202 615v38m-31 16h62m-53-16h44l12 16h-68l12-16Z" fill="#FFB23E"/>
+    <path d="m181 552 13 13 29-34" stroke="#fff" stroke-width="9"/>
+  </g>
+
+  <g stroke="#448BE8" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
+    <path d="M560 503h80m-72 0 21 51-18 83c-2 9 5 17 14 17h30c9 0 16-8 14-17l-18-83 21-51" fill="#EAF4FF"/>
+    <path d="M578 568h44m-58 53h72" stroke="#448BE8"/>
+    <path d="m584 594 16-15 16 15v20h-32v-20Z" fill="#58A5F5" stroke="none"/>
+    <path d="m589 534 11 14 11-14" stroke="#FFBE45" stroke-width="10"/>
+  </g>
+
+  <g stroke="#E4A51B" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
+    <path d="m1000 500 25 52 57 8-41 39 10 57-51-27-51 27 10-57-41-39 57-8 25-52Z" fill="#FFD34F"/>
+    <path d="m1000 533 14 29 32 5-23 22 6 32-29-15-29 15 6-32-23-22 32-5 14-29Z" fill="#FFB735" stroke="none"/>
+    <path d="m1084 494 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2 7-15Z" fill="#FFB735" stroke="none"/>
+  </g>
+</svg>

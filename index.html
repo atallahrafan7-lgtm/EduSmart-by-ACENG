@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduSmart - Platform pembelajaran IPS dan IPA interaktif">
+    <meta name="theme-color" content="#f4f6fb">
+    <title>EduSmart | Learning Dashboard</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <script>
+        (function () {
+            try {
+                var saved = JSON.parse(localStorage.getItem("edusmart_theme"));
+                var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+                document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+            } catch (e) { document.documentElement.setAttribute("data-theme", "light"); }
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#pageContent">Lewati ke konten</a>
+<div class="top-progress" id="topProgress" aria-hidden="true"></div>
+
+<div class="loader" id="loader" role="status" aria-label="Memuat EduSmart">
+    <div class="loader-box">
+        <div class="loader-animation" aria-hidden="true">
+            <span class="loader-question">?</span>
+            <span class="loader-orbit"><span></span><span></span><span></span></span>
+        </div>
+    </div>
+</div>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
+        <a class="logo" href="#/home" aria-label="EduSmart - Beranda">
+            <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+            <span class="logo-text">Edu<span class="logo-accent">Smart</span></span>
+        </a>
+
+        <div class="sidebar-label">MENU UTAMA</div>
+
+        <nav class="navigation" aria-label="Menu utama">
+            <a class="nav-link" href="#/home" data-route="home"><i class="fa-solid fa-house"></i><span>Beranda</span></a>
+            <a class="nav-link" href="#/dashboard" data-route="dashboard"><i class="fa-solid fa-gauge-high"></i><span>Dashboard</span></a>
+            <a class="nav-link" href="#/belajar" data-route="belajar"><i class="fa-solid fa-book-open"></i><span>Kategori Belajar</span></a>
+            <a class="nav-link" href="#/ips" data-route="ips"><i class="fa-solid fa-earth-asia"></i><span>Ilmu Sosial (IPS)</span></a>
+            <a class="nav-link" href="#/ipa" data-route="ipa"><i class="fa-solid fa-flask"></i><span>Ilmu Alam (IPA)</span></a>
+            <a class="nav-link" href="#/tools" data-route="tools"><i class="fa-solid fa-table-cells-large"></i><span>Semua Tools</span></a>
+            <a class="nav-link" href="#/media" data-route="media"><i class="fa-solid fa-photo-film"></i><span>Media Belajar</span></a>
+            <a class="nav-link" href="#/quiz" data-route="quiz"><i class="fa-solid fa-brain"></i><span>Latihan Kuis</span></a>
+        </nav>
+
+        <div class="sidebar-label">LAINNYA</div>
+
+        <nav class="navigation" aria-label="Menu lainnya">
+            <a class="nav-link" href="#/flashcard" data-route="flashcard"><i class="fa-solid fa-clone"></i><span>Flashcard</span></a>
+            <a class="nav-link" href="#/bookmarks" data-route="bookmarks"><i class="fa-solid fa-star"></i><span>Favorit</span></a>
+            <a class="nav-link" href="#/progress" data-route="progress"><i class="fa-solid fa-chart-line"></i><span>Progres Belajar</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h4>Belajar itu seru!</h4>
+                <p>Terus eksplorasi pengetahuan baru setiap hari.</p>
+            </div>
+            <p class="sidebar-version">EduSmart v2.0</p>
+        </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="sidebar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <a class="logo mobile-logo" href="#/home" aria-label="EduSmart"><span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                <span class="logo-text">Edu<span class="logo-accent">Smart</span></span></a>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <span>EduSmart</span>
+                <i class="fa-solid fa-chevron-right"></i>
+                <strong id="breadcrumbTitle">Dashboard</strong>
+            </nav>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" id="globalSearch" placeholder="Cari materi dan tools... (tekan /)" aria-label="Cari materi dan tools" autocomplete="off">
+                <div class="search-results" id="searchResults" role="listbox"></div>
+            </div>
+
+            <div class="topbar-right">
+                <div class="date-display" id="currentDate"></div>
+
+                <button class="icon-btn" id="themeToggle" aria-label="Ganti mode gelap atau terang"><i class="fa-solid fa-moon"></i></button>
+
+                <div class="dropdown">
+                    <button class="icon-btn" data-dropdown="notif" aria-label="Notifikasi" aria-expanded="false">
+                        <i class="fa-regular fa-bell"></i><span class="badge-dot" id="notifBadge"></span>
+                    </button>
+                    <div class="dropdown-panel">
+                        <h4>Notifikasi</h4>
+                        <ul class="notif-list" id="notifList"></ul>
+                    </div>
+                </div>
+
+                <button class="avatar" id="profileBtn" aria-label="Profil pengguna"><span id="avatarText">ES</span></button>
+            </div>
+        </header>
+
+        <section class="page-content" id="pageContent" tabindex="-1">
+            <!-- Konten dibuat oleh JavaScript -->
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 EduSmart. Belajar, Berkembang, Berprestasi.</p>
+        </footer>
+
+    </main>
+</div>
+
+<!-- NAVIGASI MOBILE -->
+<nav class="bottom-nav" aria-label="Navigasi mobile">
+    <a href="#/home" data-route="home"><i class="fa-solid fa-house"></i><span>Beranda</span></a>
+    <a href="#/belajar" data-route="belajar"><i class="fa-solid fa-book-open"></i><span>Belajar</span></a>
+    <a href="#/tools" data-route="tools"><i class="fa-solid fa-table-cells-large"></i><span>Tools</span></a>
+    <a href="#/quiz" data-route="quiz"><i class="fa-solid fa-brain"></i><span>Kuis</span></a>
+    <button data-open-menu><i class="fa-solid fa-ellipsis"></i><span>Menu</span></button>
+</nav>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="ui.js"></script>
+
+</body>
+</html>
